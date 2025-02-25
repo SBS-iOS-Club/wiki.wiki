@@ -144,5 +144,5 @@ print(wrapper(input: -1))  // 输出 nil
 掌握可选类型的使用，能够显著提升 Swift 代码的安全性和可读性。
 
 --- 
-
+接下来你可以阅读[Swift可选类型的本质](Swift可选类型的本质)  
 **参考文档**: [Swift 官方文档 - Optional](https://developer.apple.com/documentation/swift/optional)
