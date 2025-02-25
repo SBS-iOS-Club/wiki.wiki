@@ -1,4 +1,5 @@
---
-title: homepage
---
-Welcome to the wiki wiki!
+# 索引
+
+## 文档编写指南
+[语法介绍](./home1.md)
+[[./home1.md]]
