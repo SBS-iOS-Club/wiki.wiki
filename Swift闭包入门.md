@@ -245,11 +245,9 @@ Async task completed!
 
 ---
 
-## 七、总结
 
-闭包是Swift中一个非常强大且灵活的特性，它允许我们将代码作为数据进行传递和操作。通过本文的学习，你已经掌握了闭包的基本使用、传参、捕获范围、函数之间的传递、闭包的调用方式以及 `@escaping` 关键字的使用场景。希望这些内容能够帮助你在实际开发中更好地利用闭包。
 
-了解[闭包的本质](闭包的本质)
-进一步了解[官方文档](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/closures/)
+接下来你可以通过阅读[闭包的本质](闭包的本质)来进一步深入理解闭包的内存结构.  
+了解[官方文档](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/closures/)
 
 ```
