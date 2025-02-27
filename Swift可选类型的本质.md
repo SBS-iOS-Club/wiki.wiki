@@ -167,3 +167,5 @@ public enum Optional<Wrapped: ~Copyable>: ~Copyable { ... }
 ---
 
 通过深入源码可见，Swift 的 Optional 不是简单的语法糖，而是构建在类型系统底层的安全机制。它既保持了与 C 系语言的互操作性，又引入了现代类型安全的特性，成为 Swift 区别于其他语言的核心特征之一。这种设计使得空值处理从「运行时隐患」转变为「编译期可控」，代表了现代编程语言发展的方向。
+
+参考[Swift Optional源码](https://github.com/swiftlang/swift/blob/38069136d715d76e481a9effb284e83518aebd58/stdlib/public/core/Optional.swift#L121)
