@@ -17,23 +17,20 @@
 ### 闭包系列
 ```
 quadrantChart
-  title Swift闭包教程的深度与广度分布
-  x-axis 窄（专项知识） --> 广（多领域覆盖）
-  y-axis 浅（表面应用） --> 深（底层原理）
-  quadrant-1 高阶原理: "深入底层机制"
-  quadrant-2 领域专家: "实践广泛整合"
-  quadrant-3 入门基础: "简单应用场景"
-  quadrant-4 进阶优化: "特定场景深挖"
-  
-  "Swift闭包入门": [0.15, 0.2]
-  "闭包的本质": [0.35, 0.75]
-  "编译器实现闭包的原理": [0.25, 0.85]
-  "SwiftUI是闭包的艺术": [0.65, 0.45]
-  "ViewBuilder的容器闭包": [0.55, 0.55]
-  "Button的双闭包机制": [0.45, 0.4]
-  "Binding和State的内部机制": [0.7, 0.65]
-  "自定义View的闭包实践": [0.6, 0.35]
-  "闭包的循环引用预防": [0.5, 0.7]
+    title Reach and engagement of campaigns
+    x-axis Low Reach --> High Reach
+    y-axis Low Engagement --> High Engagement
+    quadrant-1 We should expand
+    quadrant-2 Need to promote
+    quadrant-3 Re-evaluate
+    quadrant-4 May be improved
+    Campaign A: [0.3, 0.6]
+    Campaign B: [0.45, 0.23]
+    Campaign C: [0.57, 0.69]
+    Campaign D: [0.78, 0.34]
+    Campaign E: [0.40, 0.34]
+    Campaign F: [0.35, 0.78]
+
 ```
 
 #### 教程:什么是闭包(纵向)
